@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cafecraftdigital.github.io/cafecraft-digital/sitemap.xml
