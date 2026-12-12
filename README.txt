@@ -5,6 +5,7 @@ FILES
 - style.css: design, layout, mobile styling and animations
 - script.js: mobile menu, pricing buttons, WhatsApp/email setup and scroll animations
 - brew-and-bloom-case-study.html: case study page for the Brew & Bloom concept
+- ember-and-olive-case-study.html and crumb-and-co-case-study.html: case study pages for the other two concepts
 - thank-you.html: page visitors land on after sending the contact form
 
 BEFORE PUBLISHING
@@ -25,7 +26,7 @@ Open index.html in a browser. For a better development workflow, open the folder
 
 PUBLISH FREE WITH GITHUB PAGES
 1. Create a public repository on GitHub.
-2. Upload all files (index.html, style.css, script.js, brew-and-bloom-case-study.html, thank-you.html and README.txt) to the repository root.
+2. Upload all files (index.html, style.css, script.js, brew-and-bloom-case-study.html, ember-and-olive-case-study.html, crumb-and-co-case-study.html, thank-you.html and README.txt) to the repository root.
 3. Open repository Settings > Pages.
 4. Under Build and deployment, select Deploy from a branch.
 5. Choose branch main and folder /(root), then Save.

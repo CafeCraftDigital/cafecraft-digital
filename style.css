@@ -76,8 +76,8 @@ h1 em, h2 em { color: #c6a878; font-weight: 500; }
 .service-card p { color: #5f5a50; font-size: 14px; line-height: 1.7; margin-top: 10px; max-width: 240px; }
 .service-card > a { position: absolute; bottom: 22px; right: 20px; font-size: 18px; }
 .work { background: var(--paper); }
-.work-grid { display: grid; grid-template-columns: 1fr; gap: 42px 25px; align-items: start; }
-.work-image { display: block; position: relative; min-height: 420px; overflow: hidden; background-size: cover; background-position: center; transition: filter .3s; }
+.work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 42px 25px; align-items: start; }
+.work-image { display: block; position: relative; min-height: 340px; overflow: hidden; background-size: cover; background-position: center; transition: filter .3s; }
 .work-image:hover { filter: brightness(.86); }
 .work-cafe { background-image: url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1100&q=85"); }
 .work-dining { background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"); }
@@ -151,6 +151,7 @@ h1 em, h2 em { color: #c6a878; font-weight: 500; }
 .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
 .js .reveal.visible { opacity: 1; transform: translateY(0); }
 @media (max-width: 900px) {
+  .work-grid { grid-template-columns: 1fr; }
   .site-header { padding: 0 5%; }
   .main-nav { gap: 18px; }
   .section-pad { padding: 85px 7%; }
