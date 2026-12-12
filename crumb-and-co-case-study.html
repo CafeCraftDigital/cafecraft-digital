@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb & Co. | Case Study - CafeCraft Digital</title>
+  <meta name="description" content="A modern artisan bakery website concept designed by CafeCraft Digital.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f4ed;
+      color: #38291f;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    header a {
+      color: #38291f;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 65vh;
+      padding: 90px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: linear-gradient(#2b211b88, #2b211b88),
+        url("https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1800") center/cover;
+      color: white;
+    }
+
+    .hero p {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 7vw, 76px);
+      max-width: 750px;
+      line-height: 1.1;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      max-width: 750px;
+      font-size: 18px;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .detail {
+      background: #eee5d8;
+      padding: 25px;
+      border-radius: 12px;
+    }
+
+    .detail h3 {
+      margin-bottom: 10px;
+    }
+
+    .preview {
+      width: 100%;
+      border-radius: 14px;
+      margin-top: 25px;
+    }
+
+    .cta {
+      background: #38291f;
+      color: white;
+      text-align: center;
+    }
+
+    .cta p {
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #d8a66b;
+      color: #241a13;
+      padding: 14px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 25px 8%;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+      .details {
+        grid-template-columns: 1fr;
+      }
+      header {
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a class="logo" href="index.html">CafeCraft Digital</a>
+    <a href="index.html">← Back to portfolio</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p>Website design case study · 03</p>
+      <h1>Crumb & Co.<br>Freshly baked. Beautifully designed.</h1>
+    </div>
+
+    <section>
+      <h2>About the project</h2>
+      <p class="intro">
+        Crumb & Co. is a modern artisan bakery website concept
+        designed to create a warm online experience. The design
+        combines soft cream colours, elegant typography and
+        beautiful bakery imagery.
+      </p>
+
+      <img class="preview"
+        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400"
+        alt="Fresh artisan bakery bread">
+    </section>
+
+    <section>
+      <h2>Project highlights</h2>
+
+      <div class="details">
+        <div class="detail">
+          <h3>Visual identity</h3>
+          <p>Warm cream, brown and caramel colours with elegant typography.</p>
+        </div>
+
+        <div class="detail">
+          <h3>Responsive design</h3>
+          <p>A layout designed to work across desktop, tablet and mobile screens.</p>
+        </div>
+
+        <div class="detail">
+          <h3>Customer experience</h3>
+          <p>Simple navigation, bakery menu, gallery and WhatsApp enquiry link.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Explore the live website</h2>
+      <p>Visit the Crumb & Co. bakery website concept.</p>
+      <a class="button"
+         href="https://cafecraftdigital.github.io/crumb-and-co/"
+         target="_blank" rel="noopener noreferrer">
+        View live website ↗
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 CafeCraft Digital · Designed with creativity.
+  </footer>
+
+</body>
+</html>
