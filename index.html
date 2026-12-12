@@ -146,7 +146,13 @@
           <div class="contact-detail"><span>EMAIL</span><a id="emailLink" href="mailto:hello@cafecraftdigital.in">hello@cafecraftdigital.in</a></div>
           <div class="contact-detail"><span>BASED IN</span><p>India · Working with local food businesses</p></div>
         </div>
-        <form class="contact-form" id="contactForm">
+        <form
+  class="contact-form"
+  id="contactForm"
+  action="https://formsubmit.co/cafecraftdigital@gmail.com"
+  method="POST"
+>
+  <input type="hidden" name="_subject" value="New CafeCraft Digital Enquiry">
           <label>Your name<input name="name" type="text" placeholder="Your full name" required></label>
           <label>Business name<input name="business" type="text" placeholder="Your café or restaurant" required></label>
           <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
@@ -157,7 +163,7 @@
           </label>
           <label>Tell us about your project<textarea name="message" rows="4" placeholder="A few details about your business and what you have in mind..." required></textarea></label>
           <button class="button button-dark submit-button" type="submit">Send enquiry <span>↗</span></button>
-          <p class="form-hint" id="formHint">Your message will open in your email app. No account or backend needed.</p>
+          <p class="form-hint" id="formHint">Submit your enquiry and we'll get back to you soon.</p>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>

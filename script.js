@@ -38,27 +38,6 @@ document.querySelectorAll("[data-package]").forEach(button => {
 
 // Contact form: creates a pre-filled email in the visitor's email app.
 // This works without a server or paid form service.
-document.getElementById("contactForm").addEventListener("submit", event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  if (!form.reportValidity()) return;
-
-  const data = new FormData(form);
-  const subject = encodeURIComponent(
-    `New website enquiry from ${data.get("name")} — ${data.get("business")}`
-  );
-  const body = encodeURIComponent(
-    `Name: ${data.get("name")}\n` +
-    `Business: ${data.get("business")}\n` +
-    `Email: ${data.get("email")}\n` +
-    `Service: ${data.get("service")}\n\n` +
-    `Project details:\n${data.get("message")}`
-  );
-
-  document.getElementById("formStatus").textContent =
-    "Your email app should open with your enquiry. Please send the email to complete your message.";
-  window.location.href = `mailto:${CONFIG.email}?subject=${subject}&body=${body}`;
-});
 
 // WhatsApp contact link.
 const whatsappLink = document.getElementById("whatsappLink");
