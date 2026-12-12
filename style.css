@@ -238,3 +238,17 @@ h1 em, h2 em { color: #c6a878; font-weight: 500; }
   background-position: center;
   background-repeat: no-repeat;
 }
+
+/* PORTFOLIO DISCLAIMER */
+
+.portfolio-disclaimer {
+  max-width: 750px;
+  margin: 25px auto 0;
+  padding: 18px 22px;
+  border-left: 3px solid #b88b60;
+  background: #f4eee5;
+  color: #746c63;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: left;
+}
