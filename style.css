@@ -252,3 +252,15 @@ h1 em, h2 em { color: #c6a878; font-weight: 500; }
   line-height: 1.8;
   text-align: left;
 }
+
+/* INSTAGRAM FOOTER LINK */
+footer a[href*="instagram.com"] {
+  color: #b88b60;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+footer a[href*="instagram.com"]:hover {
+  color: #ffffff;
+}
