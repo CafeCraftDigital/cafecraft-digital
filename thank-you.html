@@ -1,41 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thank You | CafeCraft Digital</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #111;
-      color: #f5ead7;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    .content { padding: 30px; }
-    h1 { font-size: 38px; }
-    p { color: #c9bda9; line-height: 1.7; }
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 14px 24px;
-      background: #f5ead7;
-      color: #111;
-      text-decoration: none;
-      border-radius: 5px;
-    }
-  </style>
+  <meta name="description" content="Thanks for your enquiry — CafeCraft Digital will be in touch soon.">
+  <meta name="theme-color" content="#171714">
+  <title>Thank you | CafeCraft Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="content">
-    <h1>Thank You!</h1>
-    <p>Your enquiry has been submitted successfully.</p>
-    <p>Our CafeCraft Digital team will get back to you soon.</p>
-    <a href="./">Back to Home</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CafeCraft Digital home">
+      <span class="brand-mark">C<span>✳</span></span>
+      <span class="brand-name">CafeCraft <small>DIGITAL</small></span>
+    </a>
+    <nav class="main-nav simple-nav">
+      <a href="index.html#work">All work</a>
+      <a class="nav-cta" href="index.html#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="thanks">
+    <div>
+      <p class="eyebrow">ENQUIRY RECEIVED</p>
+      <h1>Thank <em>you.</em></h1>
+      <p>Your enquiry has been submitted. The CafeCraft Digital team will get back to you soon.</p>
+      <a class="button button-dark" href="index.html">Back to home <span>↗</span></a>
+    </div>
   </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">C<span>✳</span></span><span class="brand-name">CafeCraft <small>DIGITAL</small></span></a>
+    <p>Thoughtful websites for places people love.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> CafeCraft Digital</span><a href="index.html">Back to home ↑</a><span>Made with care in India.</span></div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

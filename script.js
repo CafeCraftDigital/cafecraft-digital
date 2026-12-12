@@ -6,6 +6,9 @@ const CONFIG = {
   email: "cafecraftdigital@gmail.com"
 };
 
+// Lets CSS hide .reveal elements only when JavaScript is running.
+document.documentElement.classList.add("js");
+
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
 
@@ -36,9 +39,6 @@ document.querySelectorAll("[data-package]").forEach(button => {
   });
 });
 
-// Contact form: creates a pre-filled email in the visitor's email app.
-// This works without a server or paid form service.
-
 // WhatsApp contact link.
 const whatsappLink = document.getElementById("whatsappLink");
 if (/^\d{10,15}$/.test(CONFIG.whatsappNumber)) {
@@ -56,7 +56,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 // Reveal sections as visitors scroll.
 const revealTargets = document.querySelectorAll(
-  ".intro-grid, .service-card, .work-card, .process-grid > div, .price-card, .contact-copy, .contact-form"
+  ".hero-content, .intro-grid, .service-card, .work-card, .process-grid > div, .price-card, .contact-copy, .contact-form"
 );
 revealTargets.forEach(item => item.classList.add("reveal"));
 

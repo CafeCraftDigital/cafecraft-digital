@@ -3,27 +3,29 @@ CAFÉCRAFT DIGITAL — WEBSITE SETUP
 FILES
 - index.html: website content and sections
 - style.css: design, layout, mobile styling and animations
-- script.js: mobile menu, pricing buttons, contact form and WhatsApp setup
+- script.js: mobile menu, pricing buttons, WhatsApp/email setup and scroll animations
+- brew-and-bloom-case-study.html: case study page for the Brew & Bloom concept
+- thank-you.html: page visitors land on after sending the contact form
 
 BEFORE PUBLISHING
-1. Open script.js.
-2. Change whatsappNumber from 91XXXXXXXXXX to your WhatsApp number, digits only.
-   Example format: 919876543210
-3. Change email to an email address you can access.
-4. In index.html, update the visible email address in the contact section if needed.
-5. Replace the sample portfolio photos/projects with your own demo work as you create it.
-   The three portfolio entries are clearly labelled concept projects, not real client projects.
+1. In script.js, check whatsappNumber (digits only, with country code) and email.
+2. The visible email in the contact section is set from script.js, so change it only there.
+3. Replace the stock photos on the portfolio cards with screenshots of your own demo sites as you build them.
+   The portfolio entries are clearly labelled concept projects, not real client projects.
+4. In index.html, the form's "_next" value must be the full URL of thank-you.html on your live site.
+   Update it if your repository name or domain changes.
 
 CONTACT FORM
-The form uses a mailto link. When a visitor submits it, their device opens their configured email app with the enquiry filled in. They must press Send. This is free and needs no backend, but it is less reliable than a hosted form service.
-For a form that submits directly from the website, connect a form provider such as FormSubmit or Netlify Forms and follow its current verification/setup instructions. Test it before launch.
+The form posts to FormSubmit (formsubmit.co) and emails the enquiry to the address in the form's action URL.
+The first submission after publishing sends an activation email to that address. Click the link in it once, then test the form again.
+A hidden "_honey" field is included to reduce spam.
 
 RUN LOCALLY
 Open index.html in a browser. For a better development workflow, open the folder in VS Code and use the Live Server extension.
 
 PUBLISH FREE WITH GITHUB PAGES
 1. Create a public repository on GitHub.
-2. Upload index.html, style.css, script.js and README.txt to the repository root.
+2. Upload all files (index.html, style.css, script.js, brew-and-bloom-case-study.html, thank-you.html and README.txt) to the repository root.
 3. Open repository Settings > Pages.
 4. Under Build and deployment, select Deploy from a branch.
 5. Choose branch main and folder /(root), then Save.
