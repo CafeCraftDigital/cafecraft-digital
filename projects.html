@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Projects | CafeCraft Digital</title>
+  <meta name="description" content="Explore website design concepts by CafeCraft Digital for cafes, bakeries and restaurants.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f3ed;
+      color: #29251f;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #29251f;
+      color: white;
+    }
+
+    header h2 {
+      font-family: Georgia, serif;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 20px 65px;
+    }
+
+    .hero p {
+      color: #a2764c;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 6vw, 65px);
+      margin: 15px 0;
+    }
+
+    .hero span {
+      color: #a2764c;
+      font-style: italic;
+    }
+
+    .hero .intro {
+      max-width: 600px;
+      margin: auto;
+      color: #70675d;
+      letter-spacing: normal;
+      font-weight: normal;
+      font-size: 16px;
+    }
+
+    .projects {
+      padding: 30px 8% 90px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,.07);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .content {
+      padding: 25px;
+    }
+
+    .tag {
+      color: #a2764c;
+      font-size: 11px;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    .content h2 {
+      font-family: Georgia, serif;
+      font-size: 28px;
+      margin: 8px 0;
+    }
+
+    .content p {
+      color: #746c63;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 17px;
+      background: #29251f;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 13px;
+      margin: 4px 4px 0 0;
+    }
+
+    .btn:hover {
+      background: #a2764c;
+    }
+
+    .cta {
+      text-align: center;
+      background: #29251f;
+      color: white;
+      padding: 70px 20px;
+    }
+
+    .cta h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #d5c9ba;
+      margin-bottom: 25px;
+    }
+
+    .cta .btn {
+      background: #b88b60;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1e1b17;
+      color: #c8b9a7;
+      font-size: 13px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        padding: 18px 5%;
+      }
+
+      .projects {
+        padding-left: 5%;
+        padding-right: 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>CafeCraft Digital</h2>
+    <a href="index.html">← Back to Home</a>
+  </header>
+
+  <section class="hero">
+    <p>OUR CREATIVE WORK</p>
+    <h1>Websites made with <span>purpose.</span></h1>
+    <p class="intro">
+      Explore our website concepts created for cafes,
+      bakeries and restaurants.
+    </p>
+  </section>
+
+  <section class="projects">
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900" alt="Coffee shop interior">
+      <div class="content">
+        <span class="tag">CAFE WEBSITE</span>
+        <h2>Brew & Bloom</h2>
+        <p>A warm and modern coffee cafe website concept.</p>
+        <a class="btn" href="https://cafecraftdigital.github.io/brew-and-bloom/" target="_blank" rel="noopener">View Website ↗</a>
+        <a class="btn" href="brew-and-bloom-case-study.html">Case Study</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Elegant restaurant dining">
+      <div class="content">
+        <span class="tag">RESTAURANT WEBSITE</span>
+        <h2>Ember & Olive</h2>
+        <p>A premium restaurant website with a luxury look.</p>
+        <a class="btn" href="https://cafecraftdigital.github.io/ember-and-olive/" target="_blank" rel="noopener">View Website ↗</a>
+        <a class="btn" href="ember-and-olive-case-study.html">Case Study</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900" alt="Fresh artisan bread">
+      <div class="content">
+        <span class="tag">BAKERY WEBSITE</span>
+        <h2>Crumb & Co.</h2>
+        <p>A beautiful and inviting artisan bakery website concept.</p>
+        <a class="btn" href="https://cafecraftdigital.github.io/crumb-and-co/" target="_blank" rel="noopener">View Website ↗</a>
+        <a class="btn" href="crumb-and-co-case-study.html">Case Study</a>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="cta">
+    <h2>Let's build your website.</h2>
+    <p>Give your cafe or restaurant a beautiful online presence.</p>
+    <a class="btn" href="index.html#contact">Start Your Project →</a>
+  </section>
+
+  <footer>
+    © <span id="year"></span> CafeCraft Digital. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
