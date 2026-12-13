@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self'; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CafeCraft Digital builds premium websites, digital menus and online experiences for cafés and restaurants across India.">
   <meta name="theme-color" content="#171714">
@@ -256,21 +258,23 @@
   method="POST"
 >
   <input type="hidden" name="_subject" value="New CafeCraft Digital Enquiry">
+  <input type="hidden" name="_captcha" value="true">
+  <input type="hidden" name="_template" value="table">
   <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
   <input
   type="hidden"
   name="_next"
  value="https://cafecraftdigital.github.io/cafecraft-digital/thank-you.html"
 >
-          <label>Your name<input name="name" type="text" placeholder="Your full name" required></label>
-          <label>Business name<input name="business" type="text" placeholder="Your café or restaurant" required></label>
-          <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+          <label>Your name<input name="name" type="text" placeholder="Your full name" maxlength="80" autocomplete="name" required></label>
+          <label>Business name<input name="business" type="text" placeholder="Your café or restaurant" maxlength="100" autocomplete="organization" required></label>
+          <label>Email address<input name="email" type="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required></label>
           <label>What do you need?
             <select name="service" id="serviceSelect" required>
               <option value="">Choose a service</option><option>Starter website</option><option>Growth website</option><option>Signature+ website</option><option>Digital menu</option><option>Website update / support</option><option>Something else</option>
             </select>
           </label>
-          <label>Tell us about your project<textarea name="message" rows="4" placeholder="A few details about your business and what you have in mind..." required></textarea></label>
+          <label>Tell us about your project<textarea name="message" rows="4" maxlength="2000" placeholder="A few details about your business and what you have in mind..." required></textarea></label>
           <button class="button button-dark submit-button" type="submit">Send enquiry <span>↗</span></button>
           <p class="form-hint" id="formHint">Submit your enquiry and we'll get back to you soon.</p>
         </form>
