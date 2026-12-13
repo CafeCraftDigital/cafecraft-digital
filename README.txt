@@ -7,6 +7,9 @@ FILES
 - brew-and-bloom-case-study.html: case study page for the Brew & Bloom concept
 - ember-and-olive-case-study.html and crumb-and-co-case-study.html: case study pages for the other two concepts
 - thank-you.html: page visitors land on after sending the contact form
+- projects.html: portfolio overview page (linked from the Our work section)
+- cafecraft-og-image.jpg: social share image (1200x630, keep under 300 KB)
+- favicon-32.png, favicon.png (512), apple-touch-icon.png (180): site icons
 
 BEFORE PUBLISHING
 1. In script.js, check whatsappNumber (digits only, with country code) and email.
@@ -26,7 +29,7 @@ Open index.html in a browser. For a better development workflow, open the folder
 
 PUBLISH FREE WITH GITHUB PAGES
 1. Create a public repository on GitHub.
-2. Upload all files (index.html, style.css, script.js, brew-and-bloom-case-study.html, ember-and-olive-case-study.html, crumb-and-co-case-study.html, thank-you.html and README.txt) to the repository root.
+2. Upload all files in this folder to the repository root.
 3. Open repository Settings > Pages.
 4. Under Build and deployment, select Deploy from a branch.
 5. Choose branch main and folder /(root), then Save.

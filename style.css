@@ -264,3 +264,16 @@ footer a[href*="instagram.com"] {
 footer a[href*="instagram.com"]:hover {
   color: #ffffff;
 }
+
+/* VIEW ALL PROJECTS LINK */
+.work-all { margin-top: 28px; }
+.work-all .underlined-link { margin-top: 0; }
+
+/* PROJECTS PAGE */
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 42px 25px; align-items: start; }
+.project-card .work-image { min-height: 300px; }
+.project-card h3 { font-family: var(--serif); font-size: 24px; font-weight: 500; margin-top: 16px; }
+.project-card p { color: var(--muted); font-size: 14px; margin-top: 4px; }
+@media (max-width: 900px) { .projects-grid { grid-template-columns: 1fr; } }
+
+.contact-copy .button { margin-top: 35px; }
